@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Contacta con el equipo de Black Jack para enviarnos tus dudas, ideas o sugerencias.">
+  <title>Black Jack | Contacto</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Pixelify+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages/contacto.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="index.html" aria-label="Black Jack, inicio">
+      Black Jack
+    </a>
+
+    <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-controls="primary-navigation">
+
+    <label class="nav-toggle-label" for="nav-toggle">
+      <span class="menu-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Abrir o cerrar el menú</span>
+    </label>
+
+    <nav class="site-nav" id="primary-navigation" aria-label="Navegación principal">
+      <ul class="site-nav-list">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="juego.html">El juego</a></li>
+        <li><a href="comprar.html">Comprar</a></li>
+        <li><a href="prensa.html">Prensa</a></li>
+        <li><a href="creditos.html">Créditos</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-main">
+    <section class="contact-intro" aria-labelledby="contact-title">
+      <p class="eyebrow">06 / Contacto</p>
+      <h1 id="contact-title">Hablemos de tu próxima mano.</h1>
+      <p>¿Una duda, una idea o un error inesperado? Nos encantará leerte.</p>
+    </section>
+
+    <div class="contact-layout">
+      <section class="contact-form-panel" aria-labelledby="form-title">
+        <h2 id="form-title">Escríbenos</h2>
+        <p class="form-hint">Los campos con * son obligatorios.</p>
+
+        <form class="contact-form" action="https://formspree.io/f/mbgydvbo" method="POST">
+          <input type="hidden" name="_subject" value="Nuevo mensaje desde la web de Black Jack">
+
+          <div class="honey-field" aria-hidden="true">
+            <label for="website">No rellenes este campo</label>
+            <input id="website" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Nombre <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" placeholder="Tu nombre" autocomplete="name" maxlength="80"
+                required>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" placeholder="tu@correo.com" autocomplete="email"
+                maxlength="254" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="subject">Asunto <span aria-hidden="true">*</span></label>
+            <select id="subject" name="subject" required>
+              <option value="" selected disabled>Selecciona un motivo</option>
+              <option value="Duda sobre el juego">Duda sobre el juego</option>
+              <option value="Duda sobre la compra">Duda sobre la compra</option>
+              <option value="Error o problema">Error o problema</option>
+              <option value="Prensa o colaboración">Prensa o colaboración</option>
+              <option value="Otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Mensaje <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="6" maxlength="1000"
+              placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+            <p class="field-help">Máximo 1.000 caracteres.</p>
+          </div>
+
+          <div class="privacy-field">
+            <input id="privacy" name="privacy" type="checkbox" value="accepted" required>
+            <label for="privacy">
+              He leído el aviso de privacidad y acepto que usemos mis datos para
+              responder a este mensaje. <span aria-hidden="true">*</span>
+            </label>
+          </div>
+
+          <p class="privacy-notice">
+            Usaremos los datos de este formulario únicamente para responder a tu
+            consulta. No incluyas información sensible. Antes de publicar la web,
+            completad este aviso con la identidad y los datos de contacto del
+            responsable del tratamiento.
+          </p>
+
+          <button class="button button-primary submit-button" type="submit">
+            Enviar mensaje <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+      </section>
+
+      <aside class="contact-aside" aria-labelledby="aside-title">
+        <h2 id="aside-title">Al otro lado<br>de la mesa.</h2>
+        <p>
+          Estamos aquí para ayudarte a que la partida siga.
+        </p>
+
+        <div class="contact-channel">
+          <h3>Contacto general</h3>
+          <p>Envíanos tu consulta mediante el formulario.</p>
+        </div>
+
+        <div class="contact-channel">
+          <h3>Prensa y colaboraciones</h3>
+          <p>Selecciona ese motivo en el asunto y cuéntanos tu propuesta.</p>
+        </div>
+
+        <div class="contact-channel">
+          <h3>¿Has encontrado un error?</h3>
+          <p>
+            Indica qué ocurrió, qué esperabas y los pasos para reproducirlo.
+          </p>
+        </div>
+
+        <p class="aside-caption">
+          Gracias por ayudarnos a mejorar Black Jack.
+        </p>
+      </aside>
+    </div>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">Quizá tu respuesta ya esté aquí.</h2>
+
+      <div class="faq-grid">
+        <article class="faq-card">
+          <p class="faq-category">01 / Sobre el juego</p>
+          <h3>¿Cómo se juega?</h3>
+          <p>
+            Descubre las reglas y los primeros pasos para sentarte a la mesa.
+          </p>
+          <a href="juego.html">Explorar el juego <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="faq-card">
+          <p class="faq-category">02 / Sobre tu compra</p>
+          <h3>¿Buscas la edición digital?</h3>
+          <p>Consulta el contenido de la edición y las opciones de compra.</p>
+          <a href="comprar.html">Ver opciones <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="faq-card">
+          <p class="faq-category">03 / Sobre nosotros</p>
+          <h3>¿Quién está detrás?</h3>
+          <p>Conoce a las personas que dieron vida a cada carta y cada píxel.</p>
+          <a href="creditos.html">Ver los créditos <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div>
+        <a class="footer-logo" href="index.html">Black Jack</a>
+        <p>Una buena mano empieza aquí.</p>
+      </div>
+
+      <div class="footer-note">
+        <p>Black Jack, pero a tu ritmo.</p>
+        <p>Derechos reservados · 2026</p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
